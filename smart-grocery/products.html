@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Smart Grocery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="products">
+  <nav id="navbar"></nav>
+
+  <div class="container">
+    <h1 class="section-title">All Products</h1>
+
+    <div class="filters">
+      <div class="filter-row">
+        <label>Category:</label>
+        <select id="category-filter">
+          <option value="all">All Categories</option>
+          <option value="fruits">Fruits</option>
+          <option value="vegetables">Vegetables</option>
+          <option value="dairy">Dairy</option>
+          <option value="bakery">Bakery</option>
+          <option value="beverages">Beverages</option>
+        </select>
+
+        <label>Search:</label>
+        <input type="text" id="search-box" placeholder="Search products...">
+
+        <label>Sort:</label>
+        <select id="sort-select">
+          <option value="recommended">Recommended</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
+      <div class="filter-row">
+        <label>Min ₹:</label>
+        <input type="number" id="min-price" value="0" min="0">
+        <label>Max ₹:</label>
+        <input type="number" id="max-price" value="300" min="0">
+        <input type="range" id="price-slider" min="0" max="300" value="300">
+        <span id="slider-value">300</span>
+        <button class="btn btn-outline" id="reset-filters">Reset</button>
+      </div>
+    </div>
+
+    <p id="product-count"></p>
+    <div class="products-grid" id="products-grid"></div>
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="cart.js"></script>
+  <script src="auth.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

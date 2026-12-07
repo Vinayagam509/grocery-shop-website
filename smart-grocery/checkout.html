@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Smart Grocery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+  <nav id="navbar"></nav>
+
+  <div class="container">
+    <h1 class="section-title">Checkout</h1>
+
+    <div class="checkout-grid">
+      <form class="checkout-form" id="checkout-form">
+        <h3>Shipping Details</h3>
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" id="email" required placeholder="john@example.com">
+        </div>
+        <div class="form-group">
+          <label>Phone *</label>
+          <input type="tel" id="phone" required placeholder="9876543210">
+        </div>
+        <div class="form-group">
+          <label>Address *</label>
+          <textarea id="address" rows="3" required placeholder="123 Main Street, City, PIN"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Payment Method</label>
+          <select id="payment">
+            <option value="cod">Cash on Delivery</option>
+            <option value="card">Credit/Debit Card</option>
+            <option value="upi">UPI</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+      </form>
+
+      <div class="checkout-summary">
+        <h3>Order Summary</h3>
+        <div id="checkout-items"></div>
+        <div class="summary-row total" style="border-top:2px solid var(--dark);margin-top:15px;padding-top:15px">
+          <span>Total</span>
+          <span id="checkout-total">₹0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="cart.js"></script>
+  <script src="auth.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
